@@ -1,0 +1,16 @@
+streamlit
+pandas
+numpy
+psutil
+python-dotenv
+requests
+codecarbon
+prometheus-client
+
+# LangChain + HuggingFace (for online AI analysis)
+langchain
+langchain-community
+huggingface-hub
+
+# Optional, safe to include
+GPUtil
